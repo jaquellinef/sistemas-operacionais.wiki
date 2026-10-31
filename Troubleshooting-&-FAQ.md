@@ -108,10 +108,10 @@ Guia unificado para diagnóstico e solução de problemas comuns durante o desen
 | Pergunta | Resposta Técnica |
 | :--- | :--- |
 | **Por que a página demora quase 1 minuto no 1º acesso no Render?** |
-| No plano gratuito (*Free Tier*), o Render coloca o contêiner em modo de hibernação (*Cold Start*) após 15 minutos sem uso. O primeiro acesso "desperta" o serviço automaticamente. 
+| No plano gratuito (*Free Tier*), o Render coloca o contêiner em modo de hibernação (*Cold Start*) após 15 minutos sem uso. O primeiro acesso "desperta" o serviço automaticamente.|
 | **Por que GPU, áudio e bateria exibem 'Virtualizado' ou 'Headless'?** |
- Contêineres PaaS executam em máquinas virtuais sem placas de hardware físicas. A aplicação detecta o ambiente em nuvem e substitui leituras diretas por dados representativos de contêiner. |
+|Contêineres PaaS executam em máquinas virtuais sem placas de hardware físicas. A aplicação detecta o ambiente em nuvem e substitui leituras diretas por dados representativos de contêiner.|
 | **Como garantir a detecção correta da nuvem no dashboard?** | 
-O código checa as variáveis globais injetadas pelos provedores no `server.js`, como `process.env.RENDER` ou `process.env.RAILWAY_STATIC_URL`. |
+|O código checa as variáveis globais injetadas pelos provedores no `server.js`, como `process.env.RENDER` ou `process.env.RAILWAY_STATIC_URL`. |
 | **Como verificar se a pasta `public` subiu para o GitHub?**| 
- Acesse `https://github.com/nick_no_github/cloud-so-app` pelo navegador ou rode `git ls-files public/` no terminal. Os arquivos `index.html`, `style.css` e `app.js` devem figurar na listagem. |
+|Acesse `https://github.com/nick_no_github/cloud-so-app` pelo navegador ou rode `git ls-files public/` no terminal. Os arquivos `index.html`, `style.css` e `app.js` devem figurar na listagem.|
