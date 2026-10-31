@@ -1,5 +1,3 @@
-## 📄 Página 2: `Conceitos-de-SO-e-Kernel.md`
-
 # 🧠 Conceitos de Sistemas Operacionais e Kernel
 
 A aplicação **cloud-so-app** interage diretamente com o Kernel do Sistema Operacional hospedeiro. Abaixo estão detalhados os conceitos teóricos e como foram implementados na aplicação.
