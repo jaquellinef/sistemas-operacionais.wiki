@@ -28,11 +28,11 @@ Compreender os conceitos e funcionalidades dos Sistemas Operacionais.
 
 ## 📖 Bibliografia Básica
 
-* **TANENBAUM,AndrewS.;BOS,Herbert.** *Sistemas Operacionais Modernos*.4.ed.SãoPaulo:Pearson,2016.
+* **TANENBAUM,Andrew S.; BOS, Herbert.** *Sistemas Operacionais Modernos*.4.ed.SãoPaulo:Pearson,2016.
 * **SILBERSCHATZ, Abraham; GALVIN, Peter B.;GAGNE, Greg.** *Fundamentos de Sistemas Operacionais.*9.ed.RiodeJaneiro:LTC,2015.
 * **STALLINGS, William.** *Sistemas Operacionais: Conceitos e Projetos*.8.ed.SãoPaulo:Pearson,2015.
-* **DENARDIN,G.W.;BARRIQUELLO,C.H.** *Sistemas Operacionais de Tempo Real e sua Aplicação em Sistemas Embarcados*.Porto Alegre: Editora da UFRGS,2014.
-* **AWASTHI,A.;RAWAT,V.** *Ramificação e Tarefas do Sistema Operacional*.Edições Nosso Conhecimento,2023.
+* **DENARDIN, G. W.;BARRIQUELLO, C. H.** *Sistemas Operacionais de Tempo Real e sua Aplicação em Sistemas Embarcados*.Porto Alegre: Editora da UFRGS,2014.
+* **AWASTHI, A.;RAWAT, V.** *Ramificação e Tarefas do Sistema Operacional*.Edições Nosso Conhecimento,2023.
 * **DOWNEY, Allen B.** *Think OS: A Brief Introduction to Operating Systems*.Green Tea Press,2015.
 * **REDHAT.** *RedHat Enterprise Linux–System Administration Guide*.Documentação Oficial.
 * **DOCKERINC.** *Docker Documentation. Documentação Oficial.*Disponível em:https://docs.docker.com.
